@@ -1,0 +1,4 @@
+interface:
+  display_name: "Нарезки из стримов 2.0 · RU"
+  short_description: "Тематический монтаж стримов для YouTube и Premiere"
+  default_prompt: "Используй $stream-highlights-v2, чтобы собрать тематические выпуски из локального стрима."

@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 5,
+  "id": "stream-highlights-local",
+  "name": "Stream Highlights",
+  "version": "2.1.0",
+  "main": "index.html",
+  "host": { "app": "premierepro", "minVersion": "25.6.0" },
+  "requiredPermissions": { "localFileSystem": "request" },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "exports",
+      "label": { "default": "Экспорт нарезок" },
+      "minimumSize": { "width": 280, "height": 180 }
+    }
+  ]
+}

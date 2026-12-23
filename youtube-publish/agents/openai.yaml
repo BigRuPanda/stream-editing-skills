@@ -1,0 +1,4 @@
+interface:
+  display_name: "Публикация на YouTube · RU"
+  short_description: "Согласование и выкладка роликов на YouTube"
+  default_prompt: "Используй $youtube-publish, чтобы согласовать и запланировать эту серию готовых роликов на YouTube."

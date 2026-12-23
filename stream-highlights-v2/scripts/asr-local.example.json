@@ -1,0 +1,6 @@
+{
+  "python": "python",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "models": {"gigaam": "<каталог модели GigaAM v4 RNN-T>"}
+}

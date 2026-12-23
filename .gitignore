@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+**/scripts/asr-local.json
+.env
+.env.*
+work/
+scratch/
+outputs/
+*.mp4
+*.wav
+*.onnx
+*.gguf

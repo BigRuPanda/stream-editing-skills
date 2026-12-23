@@ -1,0 +1,4 @@
+interface:
+  display_name: "Нарезки из стрима с превьюшками 2.0 · RU"
+  short_description: "Выпуски, проекты Premiere и обложки YouTube"
+  default_prompt: "Используй $stream-highlights-with-thumbnails-v2, чтобы нарезать стрим и сделать обложку для каждого выпуска."

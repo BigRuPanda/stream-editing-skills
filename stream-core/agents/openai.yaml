@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ядро обработки стримов 2.0 · RU"
+  short_description: "Общая библиотека шортсов и нарезок 2.0. Не удалять отдельно."
+  default_prompt: "Объясни, для чего нужен $stream-core и какие скиллы его используют."
+
+policy:
+  allow_implicit_invocation: false

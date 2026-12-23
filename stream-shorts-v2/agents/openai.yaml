@@ -1,0 +1,4 @@
+interface:
+  display_name: "Шортсы 2.0 · RU"
+  short_description: "Вертикальные клипы с подсветкой речи и проектом Premiere"
+  default_prompt: "Используй $stream-shorts-v2, чтобы найти сильные моменты в этом стриме и собрать вертикальные клипы."
